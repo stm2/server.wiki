@@ -1,4 +1,4 @@
-.. headdingg_:
+.. _headdingg:
 
 Heading
 ========
