@@ -4,7 +4,7 @@ Hier werden folgende Themen besprochen:
 # [[Befehle einschicken]]
 # [[Eingabe]]
 
-[[Bild:images/Karte-Beispiel.gif]]
+[[Bild:Karte-Beispiel.gif]]
 
 == Hilfsmittel ==
 
