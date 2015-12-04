@@ -4,4 +4,4 @@ Heading
 ========
 
 
-A link to `Changelog <#Headdingg>`__
+A link to `Changelog <headdingg>`__
