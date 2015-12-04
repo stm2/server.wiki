@@ -2,4 +2,4 @@ Heading
 ========
 
 
-A link to `Changelog`__
+A link to `Changelog <Changelog>`__
