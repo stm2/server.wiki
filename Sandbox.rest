@@ -1,7 +1,11 @@
+link to `inlinetarget`__
+
 .. _headdingg:
 
 Heading
 ========
 
 
-A link to `Changelog <headdingg>`__
+A link to `Something <headdingg>`__ or `headdingg`__
+
+Inline target _`inlinetarget` 
