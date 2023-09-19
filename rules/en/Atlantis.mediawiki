@@ -1,0 +1,25 @@
+'''Atlantis''' ist der Urvater von Eressea.
+
+== Projekte ==
+* [http://www.atlantis-pbem.org/ Atlantis 4 und 5]
+* [http://www.prankster.com/project/ Atlantis 1 bis 3]
+
+== Aktive Atlantis-Spiele ==
+* [http://arno-saxena.de/atlantis/atl_home.php Arnos Atlantis] - Atlantis 4.0.10k, seit April 2004
+* [http://www.fantasya-pbem.de/ Fantasya]
+* [http://www.pbem-spiele.de/forum/viewtopic.php?f=16&t=3743 Ennos Atlantis, Codename Atlas]
+
+== Ehemalige Partien ==
+* [https://web.archive.org/web/20070209192651/http://vinyambar.de/rules.shtml#kdm Vinyambar (KDM)] - Variante basierend auf Eressea
+* [https://web.archive.org/web/20181117203743/http://www.german-atlantis.de/page.php German Atlantis (GA)] 
+* [https://web.archive.org/web/20080117202437/http://www.rorqual.de:80/ Rorqual]
+* [https://web.archive.org/web/20070515194011/http://www.ciao.de/Empiria_PBeM__412684 Empiria] - Variante basierend auf Eressea
+* [https://www.sitanleta.de/ Sitanleta]
+* [https://web.archive.org/web/20101227183824/http://www.allanon-pbem.de:80/ Allanon] - basiert auf GA
+* [https://web.archive.org/web/20090512163943/http://www.menouthis.net:80/ Menouthis] - Neuentwicklung in Java, von den Allanon-Machern. Start Mai 2008.
+
+== Externe Links ==
+
+* [http://en.wikipedia.org/wiki/Atlantis_PbeM Wikipedia]
+* [http://groups.yahoo.com/group/atlantisdev/ Atlantis Developer Mailingliste]
+* [https://web.archive.org/web/20160304124244/http://home.arcor.de/sinn/links.html Eine Atlantis Fanseite]
